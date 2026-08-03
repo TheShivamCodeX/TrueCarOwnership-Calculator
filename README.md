@@ -81,8 +81,8 @@ app/
 
 ```bash
 # Clone the repo
-git clone https://github.com/Shivam03368/tco-calculator.git
-cd tco-calculator
+git clone https://github.com/TheShivamCodeX/TrueCarOwnership-Calculator.git
+cd TrueCarOwnership-Calculator
 
 # Install dependencies
 npm install
@@ -133,7 +133,7 @@ The calculator uses a 5-year ownership model with:
 
 ### Deploy to Vercel (Recommended)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Shivam03368/tco-calculator)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/TheShivamCodeX/TrueCarOwnership-Calculator)
 
 ```bash
 # Or via CLI
@@ -163,7 +163,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 👤 Author
 
-**Shivam** — [@Shivam03368](https://github.com/Shivam03368)
+**Shivam** — [@TheShivamCodeX](https://github.com/TheShivamCodeX)
 
 ---
 
